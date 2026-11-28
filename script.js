@@ -57,7 +57,13 @@ function startLevel(level) {
 function showCard() {
   // Si le deck est épuisé, on le remélange (boucle infinie)
   if (state.index >= state.deck.length) {
-    state.deck  = shuffle(state.deck);
+    const last = state.deck[state.deck.length - 1];
+    state.deck = shuffle(state.deck);
+    // Évite que la dernière carte vue ressorte immédiatement en tête
+    if (state.deck.length > 1 && state.deck[0] === last) {
+      [state.deck[0], state.deck[state.deck.length - 1]] =
+        [state.deck[state.deck.length - 1], state.deck[0]];
+    }
     state.index = 0;
   }
 
