@@ -11,76 +11,27 @@
   <header class="site-header">
     <a href="https://frisk038.github.io/OnePieceGames/" class="back-link">← Tous les jeux</a>
     <h1 class="site-title">One Piece <span class="accent">Épithète</span></h1>
+    <p id="level-badge" class="level-badge">Niveau 1</p>
   </header>
 
   <main id="app">
-
-    <!-- Écran de sélection du niveau -->
-    <section id="screen-level" class="screen active">
-      <p class="intro-text">Connais-tu les surnoms légendaires des pirates et marines ?</p>
-      <div class="level-buttons">
-        <button class="btn-level" data-level="1">
-          <span class="stars">⭐</span>
-          <span class="level-name">Niveau 1</span>
-          <span class="level-label">Marin débutant</span>
-        </button>
-        <button class="btn-level" data-level="2">
-          <span class="stars">⭐⭐</span>
-          <span class="level-name">Niveau 2</span>
-          <span class="level-label">Pirate confirmé</span>
-        </button>
-        <button class="btn-level" data-level="3">
-          <span class="stars">⭐⭐⭐</span>
-          <span class="level-name">Niveau 3</span>
-          <span class="level-label">Roi des Pirates</span>
-        </button>
-      </div>
-    </section>
-
-    <!-- Écran de jeu -->
-    <section id="screen-game" class="screen">
-      <div class="score-bar">
-        <span class="score-label">Score</span>
-        <span id="score-display" class="score-value">0 / 0</span>
+    <div class="card">
+      <div class="epithet-wrapper">
+        <span class="quote-mark open">"</span>
+        <p id="epithet-text" class="epithet-text"></p>
+        <span class="quote-mark close">"</span>
       </div>
 
-      <div class="card">
-        <div class="epithet-wrapper">
-          <span class="quote-mark open">"</span>
-          <p id="epithet-text" class="epithet-text"></p>
-          <span class="quote-mark close">"</span>
-        </div>
-
-        <div id="reveal-zone" class="reveal-zone hidden">
-          <p id="character-name" class="character-name"></p>
-        </div>
-
-        <div class="card-actions">
-          <button id="btn-reveal" class="btn-reveal">Révéler</button>
-          <div id="btn-score-group" class="btn-score-group hidden">
-            <button id="btn-knew" class="btn-knew">✅ Je savais !</button>
-            <button id="btn-didnt" class="btn-didnt">❌ Je savais pas</button>
-          </div>
-        </div>
+      <div id="reveal-zone" class="reveal-zone hidden">
+        <p id="character-name" class="character-name"></p>
       </div>
 
-      <button id="btn-next" class="btn-next hidden">Épithète suivante →</button>
-    </section>
-
-    <!-- Écran de fin -->
-    <section id="screen-end" class="screen">
-      <div class="end-card">
-        <div class="end-trophy">🏴‍☠️</div>
-        <h2 class="end-title">Niveau terminé !</h2>
-        <p id="end-score-text" class="end-score-text"></p>
-        <p id="end-comment" class="end-comment"></p>
-        <div class="end-actions">
-          <button id="btn-replay" class="btn-primary">Rejouer ce niveau</button>
-          <button id="btn-change-level" class="btn-secondary">Changer de niveau</button>
-        </div>
+      <div class="card-actions">
+        <button id="btn-reveal" class="btn-reveal">Révéler</button>
+        <button id="btn-next"       class="btn-next    hidden">Épithète suivante →</button>
+        <button id="btn-next-level" class="btn-next-level hidden">⬆ Passer au niveau <span id="next-level-num">2</span></button>
       </div>
-    </section>
-
+    </div>
   </main>
 
   <script src="epithets.js"></script>
