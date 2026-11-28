@@ -97,20 +97,22 @@ body {
 .epithet-wrapper {
   position: relative;
   text-align: center;
-  padding: 1rem 1.5rem;
+  padding: 1.5rem 2.5rem;
 }
 
+/* Guillemets décoratifs positionnés absolument — n'impactent pas le layout */
 .quote-mark {
-  font-size: 4rem;
-  line-height: 0;
+  position: absolute;
+  font-size: 5rem;
+  line-height: 1;
   color: var(--accent);
-  opacity: 0.35;
-  display: block;
+  opacity: 0.2;
   font-family: Georgia, serif;
   user-select: none;
+  pointer-events: none;
 }
-.quote-mark.open  { text-align: left;  margin-bottom: -1rem; }
-.quote-mark.close { text-align: right; margin-top: -1rem; }
+.quote-mark.open  { top: -0.25rem;  left:  0.5rem; }
+.quote-mark.close { bottom: -0.75rem; right: 0.5rem; }
 
 .epithet-text {
   font-size: clamp(1.5rem, 6vw, 2.5rem);
@@ -119,6 +121,8 @@ body {
   color: var(--text);
   line-height: 1.3;
   letter-spacing: 0.01em;
+  position: relative; /* passe au-dessus des guillemets absolus */
+  z-index: 1;
 }
 
 /* ── Révélation ───────────────────────────────────────────── */
@@ -187,19 +191,23 @@ body {
 
 .btn-next-level {
   padding: 0.65rem 1.5rem;
-  background: transparent;
-  border: 1px solid var(--border);
+  background: rgba(244, 162, 97, 0.1);
+  border: 1px solid rgba(244, 162, 97, 0.4);
   border-radius: 8px;
-  color: var(--text-muted);
+  color: var(--accent);
   font-family: system-ui, sans-serif;
   font-size: 0.88rem;
   cursor: pointer;
-  transition: border-color var(--transition), color var(--transition);
+  transition: background var(--transition), border-color var(--transition), transform var(--transition);
   letter-spacing: 0.03em;
   width: 100%;
 }
-.btn-next-level:hover { border-color: var(--text-muted); color: var(--text); }
-.btn-next-level:focus-visible { outline: 2px solid var(--text-muted); outline-offset: 2px; }
+.btn-next-level:hover {
+  background: rgba(244, 162, 97, 0.2);
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+.btn-next-level:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .btn-next-level.hidden { display: none; }
 
 /* ── Responsive ───────────────────────────────────────────── */
