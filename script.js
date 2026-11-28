@@ -24,7 +24,9 @@ const ui = {
   epithetText:   document.getElementById("epithet-text"),
   revealZone:    document.getElementById("reveal-zone"),
   characterName: document.getElementById("character-name"),
+  guessActions:  document.getElementById("guess-actions"),
   btnReveal:     document.getElementById("btn-reveal"),
+  btnSkip:       document.getElementById("btn-skip"),
   btnNext:       document.getElementById("btn-next"),
   btnNextLevel:  document.getElementById("btn-next-level"),
   nextLevelNum:  document.getElementById("next-level-num"),
@@ -65,10 +67,15 @@ function showCard() {
 
   // Reset
   ui.revealZone.classList.add("hidden");
-  ui.btnReveal.hidden    = false;
-  ui.btnReveal.disabled  = false;
+  ui.guessActions.classList.remove("hidden");
   ui.btnNext.classList.add("hidden");
   ui.btnNextLevel.classList.add("hidden");
+}
+
+// Avance d'une carte (après une révélation ou un skip)
+function nextCard() {
+  state.index++;
+  showCard();
 }
 
 function reveal() {
@@ -79,7 +86,7 @@ function reveal() {
   void ui.characterName.offsetWidth;
   ui.characterName.style.animation = "";
 
-  ui.btnReveal.hidden = true;
+  ui.guessActions.classList.add("hidden");
   ui.btnNext.classList.remove("hidden");
 
   // Bouton "niveau suivant" seulement si un niveau supérieur existe dans les données
@@ -88,16 +95,12 @@ function reveal() {
     ui.nextLevelNum.textContent = nextLevel;
     ui.btnNextLevel.classList.remove("hidden");
   }
-
-  state.index++;
 }
 
 // ── Événements ─────────────────────────────────────────────────────────────
 ui.btnReveal.addEventListener("click", reveal);
-
-ui.btnNext.addEventListener("click", () => {
-  showCard();
-});
+ui.btnSkip.addEventListener("click", nextCard);
+ui.btnNext.addEventListener("click", nextCard);
 
 ui.btnNextLevel.addEventListener("click", () => {
   startLevel(state.level + 1);
