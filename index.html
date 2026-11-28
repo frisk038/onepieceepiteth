@@ -3,41 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>One Piece — Épithète</title>
-  <link rel="stylesheet" href="style.css?v=2" />
+  <title>One Piece Épithète — Devine le personnage</title>
+  <meta name="description" content="« Le Roux », « L'Œil de Faucon », « La Jambe Noire »… Retrouve le personnage One Piece derrière son épithète. 3 niveaux de difficulté !" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>" />
+  <link rel="stylesheet" href="style.css?v=3" />
 </head>
 <body>
 
-  <header class="site-header">
-    <a href="https://frisk038.github.io/OnePieceGames/" class="back-link">← Tous les jeux</a>
-    <h1 class="site-title">One Piece <span class="accent">Épithète</span></h1>
-    <p id="level-badge" class="level-badge">Niveau 1</p>
+  <div class="waves-top"></div>
+
+  <header>
+    <div class="header-inner">
+      <div class="epithet-icon">📜</div>
+      <h1>One Piece <span>Épithète</span></h1>
+      <p class="subtitle">Retrouve le personnage derrière son épithète — es-tu un vrai nakama ?</p>
+      <a class="back-btn" href="https://frisk038.github.io/OnePieceGames/" target="_blank" rel="noopener">
+        ← Tous les jeux
+      </a>
+    </div>
   </header>
 
-  <main id="app">
-    <div class="card">
-      <div class="epithet-wrapper">
-        <span class="quote-mark open">"</span>
-        <p id="epithet-text" class="epithet-text"></p>
-        <span class="quote-mark close">"</span>
-      </div>
+  <main>
+    <section class="game">
+      <p id="level-badge" class="level-badge">Niveau 1</p>
 
-      <div id="reveal-zone" class="reveal-zone hidden">
-        <p id="character-name" class="character-name"></p>
-      </div>
-
-      <div class="card-actions">
-        <div id="guess-actions" class="guess-actions">
-          <button id="btn-reveal" class="btn-reveal">Révéler</button>
-          <button id="btn-skip"   class="btn-skip">Passer cette épithète →</button>
+      <div class="card">
+        <div class="epithet-wrapper">
+          <span class="quote-mark open">"</span>
+          <p id="epithet-text" class="epithet-text"></p>
+          <span class="quote-mark close">"</span>
         </div>
-        <button id="btn-next"       class="btn-next    hidden">Épithète suivante →</button>
-        <button id="btn-next-level" class="btn-next-level hidden">⬆ Passer au niveau <span id="next-level-num">2</span></button>
+
+        <div id="reveal-zone" class="reveal-zone hidden">
+          <p class="reveal-label">C'est…</p>
+          <p id="character-name" class="character-name"></p>
+        </div>
+
+        <div class="card-actions">
+          <div id="guess-actions" class="guess-actions">
+            <button id="btn-reveal" class="btn-primary">Révéler</button>
+            <button id="btn-skip"   class="btn-skip">Passer cette épithète →</button>
+          </div>
+          <button id="btn-next"       class="btn-outline hidden">Épithète suivante →</button>
+          <button id="btn-next-level" class="btn-ghost   hidden">⬆ Passer au niveau <span id="next-level-num">2</span></button>
+        </div>
       </div>
-    </div>
+    </section>
   </main>
 
-  <script src="epithets.js?v=2"></script>
-  <script src="script.js?v=2"></script>
+  <footer>
+    <p>⚓ Fait avec passion par <strong>frisk038</strong> — <em>Je serai le Roi des Pirates !</em></p>
+  </footer>
+
+  <div class="waves-bottom"></div>
+
+  <script src="epithets.js?v=3"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
