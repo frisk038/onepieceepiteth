@@ -1,0 +1,96 @@
+1	Le Roi des Pirates	Gol D. Roger
+2	Le Roi Sombre	Silvers Rayleigh
+3	Le Chapeau de Paille	Monkey D. Luffy
+4	La Chatte Voleuse	Nami
+5	Soul King	Brook
+6	Œil de Faucon	Dracule Mihawk
+7	La Hyène	Bellamy
+8	Le Démon Céleste	Donquixote Doflamingo
+9	Le Roi des Tireurs	Usopp
+10	Le Guerrier de la Libération	Nika
+11	Le Dieu du Soleil	Nika
+12	Big Mom	Charlotte Linlin
+13	Le Plus Grand Bretteur du Monde	Dracule Mihawk
+14	La Plus Puissante Créature du Monde	Kaido
+15	Le Bras Droit du Roi des Pirates	Silvers Rayleigh
+16	Le Chasseur de Pirates	Roronoa Zoro
+17	La Jambe Noire	Sanji
+18	L'Enfant du Démon	Nico Robin
+19	Le Cyborg	Franky
+20	Le Paladin des Mers	Jinbe
+21	Le Chirurgien de la Mort	Trafalgar D. Water Law
+22	L'Impératrice Pirate	Boa Hancock
+23	Le Roi des Enfers	Roronoa Zoro
+24	Le Fredonneur	Brook
+25	Le Renard Argenté	Foxy
+26	Le Lion d'Or	Shiki
+27	Le Bouddha	Sengoku
+28	Le Pirate Volant	Shiki
+29	L'Amateur de barbe à papa	Tony Tony Chopper
+30	L'Homme le Plus Fort du Monde	Edward Newgate
+31	Le Héros de la Marine	Monkey D. Garp
+32	Le Criminel le Plus Recherché du Monde	Monkey D. Dragon
+33	Aux Pieds Rouges	Zeff
+34	Le Transporteur de Continents	Oz
+35	Joker	Doflamingo
+36	Chien Rouge	Sakazuki
+37	Faisan Bleu	Kuzan
+38	Singe Jaune	Borsalino
+39	Tigre Violet	Issho
+40	Taureau Vert	Aramaki
+41	Lucy	Luffy+Sabo
+42	Doctorine	Kureha
+43	Le Dieu de la Lame	Shimotsuki Ryuma
+44	L'Empereur des Flammes	Sabo
+45	De la Pluie	Shiryu
+46	L'Hypnotiseur	Jango
+47	Le Roi des Gladiateurs	Kyros
+48	Le Chasseur Blanc	Smoker
+49	Klahadoll	Kuro
+50	Kamazo l'Assassin	Killer
+51	À la Massue	Alvida
+52	Le Dresseur de Fauves	Morge
+53	L'Acrobate	Cabaji
+54	Aux Poings d'Acier	Fullbody
+55	Le Roi de la Nuit	Nekomamushi
+56	Le Roi du Jour	Inuarashi
+57	Le Chirurgien de Génie	Hogback
+58	Poison Pink	Vinsmoke Reiju
+59	Sparking Red	Vinsmoke Ichiji
+60	Electric Blue	Vinsmoke Niji
+61	Winch Green	Vinsmoke Yonji
+62	La Sorcière des Montagnes	Mother Carmel
+63	Le Chevalier Gourmet	Streusen
+64	Le Faiseur de Miracles	Emporio Ivankov
+65	Du Masque de Fer	Duval
+66	Le Perfide	Don Krieg
+67	Le Pirate au Cheval Blanc	Cavendish
+68	La Quincaille	Wapol
+69	L'Incarnation de l'Amour	Otohime
+70	La Sorcière des Glaces	Whitey Bay
+71	La Scie	Arlong
+72	Le Supersonique	Van Augur
+73	Champion	Jesus Burgess
+74	Le Roi Dépravé	Avalo Pizarro
+75	Le Shérif Démoniaque	Laffitte
+76	La Gloutonne	Jewelry Bonney
+77	La Drille	Don Chinjao
+78	La Sécheresse	Jack
+79	La Pandémie	Queen
+80	L'Incendie	King
+81	Le Renard de Feu	Kinemon
+82	La Princesse Démone	Yamato
+83	Le Chevalier des Cieux	Gan Forr
+84	La Reine du Quartier des Plaisirs	Stussy
+85	Le Roi des Menteurs	Montblanc Norland
+86	Le Roi Bagarreur	Elizabello II
+87	Le Héros des Esclaves	Fisher Tiger
+88	Le Buffle d'Eau	Atmos
+89	La Lame Fleurie	Vista
+90	Le Démon Rouge	Brogy
+91	Le Démon Bleu	Dorry
+92	Le Magicien	Basil Hawkins
+93	Le Tyran	Bartholomew Kuma
+94	La Poigne	Monkey D. Garp
+95	Le Moine Fou	Urouge
+96	La Lumière de la Révolution	Nico Robin
